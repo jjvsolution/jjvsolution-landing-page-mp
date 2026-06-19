@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="description" content="Payment Portal: gestión integral de cobranzas y pagos. Deudas, cuotas, pagos y dashboard financiero en tiempo real. CLP, UF, USD y Transbank. Solicita demo.">
+  <title>JJV SOLUTIONS | Portal de Pagos — Cobranzas y Pagos</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-primary": "#85d3df",
+            "surface-container-low": "#f1f4f4",
+            "on-primary": "#ffffff",
+            "inverse-on-surface": "#eef1f2",
+            "on-secondary-fixed": "#001b3f",
+            "on-primary-container": "#abf3ff",
+            "outline": "#6f797b",
+            "primary-container": "#18727d",
+            "slate-muted": "#475569",
+            "background": "#f7fafa",
+            "on-surface": "#181c1d",
+            "secondary": "#405e93",
+            "on-tertiary-container": "#ffe1d0",
+            "tertiary-fixed": "#ffdcc6",
+            "outline-variant": "#bec8ca",
+            "error": "#ba1a1a",
+            "tertiary": "#774217",
+            "surface-tint": "#016873",
+            "on-tertiary": "#ffffff",
+            "on-secondary-fixed-variant": "#264679",
+            "primary": "#005862",
+            "on-tertiary-fixed-variant": "#6d390f",
+            "surface-dim": "#d8dadb",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-fixed-dim": "#ffb785",
+            "on-error": "#ffffff",
+            "on-secondary-container": "#315084",
+            "surface": "#f7fafa",
+            "inverse-surface": "#2d3132",
+            "on-secondary": "#ffffff",
+            "on-error-container": "#93000a",
+            "surface-container-high": "#e6e9e9",
+            "tertiary-container": "#94592d",
+            "primary-fixed": "#a1effb",
+            "error-container": "#ffdad6",
+            "slate-text": "#1a1a1a",
+            "surface-variant": "#e0e3e3",
+            "surface-container": "#eceeef",
+            "primary-fixed-dim": "#85d3df",
+            "surface-container-highest": "#e0e3e3",
+            "on-surface-variant": "#3f484a",
+            "on-primary-fixed": "#001f24",
+            "surface-soft": "#f8fafc",
+            "secondary-fixed-dim": "#abc7ff",
+            "on-primary-fixed-variant": "#004f57",
+            "teal-glow": "#24a1ae",
+            "on-background": "#181c1d",
+            "secondary-container": "#a6c4ff",
+            "on-tertiary-fixed": "#301400",
+            "secondary-fixed": "#d7e2ff",
+            "surface-bright": "#f7fafa"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "stack-lg": "32px",
+            "gutter": "24px",
+            "stack-md": "16px",
+            "section-gap-lg": "120px",
+            "section-gap-sm": "64px",
+            "container-max": "1200px"
+          },
+          "fontFamily": {
+            "headline-lg": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "display-hero": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "label-caps": ["Plus Jakarta Sans"],
+            "display-hero-mobile": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+            "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+            "display-hero": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+            "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+            "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+            "display-hero-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "800"}],
+            "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}]
+          }
+        },
+      },
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #f7fafa;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .fill-icon {
+      font-variation-settings: 'FILL' 1;
+    }
+    .hero-gradient {
+      background: radial-gradient(circle at top right, rgba(0, 88, 98, 0.05) 0%, transparent 50%),
+                  radial-gradient(circle at bottom left, rgba(36, 161, 174, 0.05) 0%, transparent 50%);
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(226, 232, 240, 0.8);
+    }
+    .brand-button-gradient {
+      background: linear-gradient(135deg, #005862 0%, #016873 100%);
+    }
+    .dot-pattern {
+      background-image: radial-gradient(#005862 0.5px, transparent 0.5px);
+      background-size: 24px 24px;
+      opacity: 0.03;
+    }
+    .skip-link {
+      position: absolute;
+      top: -100%;
+      left: 1rem;
+      z-index: 100;
+      padding: 0.75rem 1rem;
+      background: #005862;
+      color: #ffffff;
+      border-radius: 0.5rem;
+      font-weight: 700;
+    }
+    .skip-link:focus {
+      top: 1rem;
+    }
+    .flow-line {
+      background: linear-gradient(90deg, #005862 0%, #24a1ae 50%, #005862 100%);
+      height: 2px;
+    }
+  </style>
+</head>
+<body class="text-on-surface overflow-x-hidden">
+  <a href="#inicio" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-container/80 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm h-20" id="header">
+    <div class="flex justify-between items-center max-w-container-max mx-auto px-gutter h-full">
+      <a href="index.html" class="flex items-center gap-2" aria-label="JJV SOLUTIONS - Inicio">
+        <img alt="JJV SOLUTIONS Logo" class="h-10 w-auto object-contain" src="assets/logo_jjvs.png">
+      </a>
+      <nav class="hidden md:flex items-center gap-8" aria-label="Navegación principal">
+        <a class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary py-1" href="#inicio">Inicio</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#funcionalidades">Funcionalidades</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#flujo">Flujo</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#contacto">Contacto</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html#saas">Soluciones JJV</a>
+      </nav>
+      <div class="flex items-center gap-4">
+        <a class="hidden md:inline-flex brand-button-gradient text-white px-6 py-2.5 rounded-lg font-bold text-body-md transition-all hover:opacity-90 active:scale-95 shadow-lg shadow-primary/20" href="#contacto">
+          Solicitar demo
+        </a>
+        <button type="button" class="md:hidden text-primary" id="mobile-menu-btn" aria-label="Abrir menú" aria-expanded="false">
+          <span class="material-symbols-outlined text-headline-md">menu</span>
+        </button>
+      </div>
+    </div>
+    <nav class="md:hidden hidden bg-surface border-b border-outline-variant/30 shadow-lg" id="mobile-nav" aria-label="Navegación móvil">
+      <div class="max-w-container-max mx-auto px-gutter py-4 flex flex-col gap-4">
+        <a class="text-primary font-bold font-body-md py-1" href="#inicio">Inicio</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#funcionalidades">Funcionalidades</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#flujo">Flujo</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#contacto">Contacto</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="index.html#saas">Soluciones JJV</a>
+        <a class="inline-flex brand-button-gradient text-white px-6 py-3 rounded-lg font-bold text-center" href="#contacto">Solicitar demo</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="relative pt-40 pb-section-gap-lg overflow-hidden hero-gradient" id="inicio">
+      <div class="absolute inset-0 dot-pattern"></div>
+      <div class="max-w-container-max mx-auto px-gutter relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center">
+          <div class="space-y-stack-md">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary mb-4">
+              <span class="material-symbols-outlined text-sm fill-icon">payments</span>
+              <span class="font-label-caps text-label-caps">MÓDULO SAAS · JJV SOLUTIONS</span>
+            </div>
+            <h1 class="font-display-hero text-display-hero-mobile md:text-display-hero text-primary leading-tight">
+              Portal de Pagos — <span class="text-teal-glow">cobranzas bajo control</span>
+            </h1>
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+              Gestión integral de deudas, cuotas y pagos en un solo portal web. Dashboard financiero en tiempo real, trazabilidad completa y control de acceso por roles, integrado al ecosistema Access Control de JJV Solutions.
+            </p>
+            <div class="pt-6 flex flex-wrap gap-4">
+              <a class="brand-button-gradient text-white px-8 py-4 rounded-xl font-bold text-body-md shadow-xl shadow-primary/20 hover:scale-[1.02] transition-transform" href="#contacto">
+                Solicitar demo
+              </a>
+              <a class="bg-white border border-primary/20 text-primary px-8 py-4 rounded-xl font-bold text-body-md hover:bg-primary/5 transition-colors" href="#funcionalidades">
+                Ver funcionalidades
+              </a>
+            </div>
+            <div class="pt-8 flex flex-wrap gap-6">
+              <div class="flex items-center gap-2 text-on-surface-variant text-sm">
+                <span class="material-symbols-outlined text-primary fill-icon text-lg">currency_exchange</span>
+                CLP · UF · USD
+              </div>
+              <div class="flex items-center gap-2 text-on-surface-variant text-sm">
+                <span class="material-symbols-outlined text-primary fill-icon text-lg">credit_card</span>
+                Transferencia · Transbank
+              </div>
+              <div class="flex items-center gap-2 text-on-surface-variant text-sm">
+                <span class="material-symbols-outlined text-primary fill-icon text-lg">shield</span>
+                Permisos granulares
+              </div>
+            </div>
+          </div>
+          <div class="relative">
+            <div class="relative z-20 rounded-2xl overflow-hidden shadow-2xl border border-outline-variant/20">
+              <img alt="Dashboard financiero de Payment Portal con indicadores de deuda, pagos y morosidad" class="w-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTfq6GOiKenK-DFoikjyPrkVr2ge3rDPh71yUp61mDDdWmn-HYExTnoU7g4Y1sybP0M9HLZAHQC51Ip_CjdyZyPU3sw9lgSMXgxolkZIYuiYN7aSOKpWPBYYSB9WcO1TA9VkRHYNv9B5KaIZJAsd5gJmgVvn4xa0pz-iphJfbrYg7cYcLVzD4xHKT1t5qyIjeAv6_Jqf5ftuX4Vs6GaU1u75vZdDLltNuZw1174baoUVEhiGkvIcNlx3vGLTCAqv3EFAo2moM1lIHb">
+            </div>
+            <div class="absolute -bottom-6 -left-6 md:-bottom-8 md:-left-8 glass-card p-5 rounded-2xl shadow-xl max-w-[220px] border-l-4 border-teal-glow z-30">
+              <p class="text-2xl font-extrabold text-primary mb-1">$12.4M</p>
+              <p class="text-xs text-on-surface-variant font-label-caps uppercase">Recaudación mensual</p>
+            </div>
+            <div class="absolute -top-6 -right-6 md:-top-8 md:-right-8 glass-card p-5 rounded-2xl shadow-xl max-w-[200px] border-l-4 border-error z-30">
+              <p class="text-2xl font-extrabold text-error mb-1">23</p>
+              <p class="text-xs text-on-surface-variant font-label-caps uppercase">Cuotas vencidas</p>
+            </div>
+            <div class="absolute -top-10 -right-10 w-40 h-40 bg-teal-glow/10 rounded-full blur-3xl -z-10"></div>
+            <div class="absolute -bottom-10 -left-10 w-60 h-60 bg-primary/10 rounded-full blur-3xl -z-10"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-section-gap-lg bg-white relative" id="propuesta">
+      <div class="max-w-container-max mx-auto px-gutter">
+        <div class="max-w-3xl mx-auto text-center">
+          <h2 class="font-headline-md text-headline-md text-primary mb-4">Propuesta de valor</h2>
+          <p class="font-body-lg text-body-lg text-on-surface-variant">
+            Centraliza el ciclo <strong class="text-primary">deuda → cuota → pago</strong> en un solo portal web, con visibilidad ejecutiva, trazabilidad por deuda/cuota/pago y operación diaria mediante mantenedores con permisos granulares. Pensado para equipos administrativos, finanzas y cobranzas que necesitan controlar obligaciones entre usuarios pagadores y empresas acreedoras.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-section-gap-lg bg-surface-container-low relative" id="funcionalidades">
+      <div class="max-w-container-max mx-auto px-gutter">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="font-headline-lg text-headline-lg text-primary mb-4">Funcionalidades principales</h2>
+          <p class="font-body-lg text-body-lg text-on-surface-variant">Cuatro módulos integrados que cubren todo el ciclo de cobranza, desde el registro de la obligación hasta la conciliación del pago.</p>
+        </div>
+
+        <!-- Dashboard -->
+        <div class="mb-12">
+          <div class="flex items-center gap-4 mb-8">
+            <div class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center">
+              <span class="material-symbols-outlined fill-icon">dashboard</span>
+            </div>
+            <div>
+              <h3 class="font-headline-md text-headline-md text-primary">Dashboard financiero</h3>
+              <p class="text-on-surface-variant text-sm">Panel de control con indicadores actualizados automáticamente</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="glass-card p-5 rounded-xl text-center">
+              <span class="material-symbols-outlined text-primary mb-2">account_balance</span>
+              <p class="font-bold text-primary text-sm">Total deuda</p>
+              <p class="text-xs text-on-surface-variant mt-1">Obligaciones registradas</p>
+            </div>
+            <div class="glass-card p-5 rounded-xl text-center">
+              <span class="material-symbols-outlined text-teal-glow mb-2">paid</span>
+              <p class="font-bold text-primary text-sm">Total pagado</p>
+              <p class="text-xs text-on-surface-variant mt-1">Monto recaudado</p>
+            </div>
+            <div class="glass-card p-5 rounded-xl text-center">
+              <span class="material-symbols-outlined text-secondary mb-2">pending</span>
+              <p class="font-bold text-primary text-sm">Total pendiente</p>
+              <p class="text-xs text-on-surface-variant mt-1">Saldo por cobrar</p>
+            </div>
+            <div class="glass-card p-5 rounded-xl text-center">
+              <span class="material-symbols-outlined text-error mb-2">warning</span>
+              <p class="font-bold text-primary text-sm">Morosidad</p>
+              <p class="text-xs text-on-surface-variant mt-1">Cuotas vencidas</p>
+            </div>
+            <div class="glass-card p-5 rounded-xl text-center">
+              <span class="material-symbols-outlined text-primary mb-2">calendar_month</span>
+              <p class="font-bold text-primary text-sm">Recaudación mensual</p>
+              <p class="text-xs text-on-surface-variant mt-1">Ingresos del período</p>
+            </div>
+            <div class="glass-card p-5 rounded-xl text-center">
+              <span class="material-symbols-outlined text-primary mb-2">receipt_long</span>
+              <p class="font-bold text-primary text-sm">Deudas / cuotas</p>
+              <p class="text-xs text-on-surface-variant mt-1">Volumen operativo</p>
+            </div>
+            <div class="glass-card p-5 rounded-xl text-center col-span-2 md:col-span-2">
+              <span class="material-symbols-outlined text-error mb-2">event_busy</span>
+              <p class="font-bold text-primary text-sm">Cuotas vencidas</p>
+              <p class="text-xs text-on-surface-variant mt-1">Conteo y monto de morosidad · Tabla histórica de recaudación por mes</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature cards grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="glass-card p-8 rounded-2xl hover:shadow-2xl hover:border-primary/40 transition-all duration-300 group">
+            <div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+              <span class="material-symbols-outlined text-3xl">receipt</span>
+            </div>
+            <h3 class="font-headline-md text-xl text-primary mb-3">Deudas por pagar</h3>
+            <p class="font-body-md text-body-md text-on-surface-variant mb-4">Registro y administración de obligaciones financieras con usuario pagador, empresa acreedora y Pay ID único.</p>
+            <ul class="space-y-2 text-sm text-on-surface-variant">
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary text-xs mt-0.5">check_circle</span> CRUD con búsqueda, ordenamiento y acciones masivas</li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary text-xs mt-0.5">check_circle</span> Vista detalle: totales y listado de cuotas por estado</li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary text-xs mt-0.5">check_circle</span> Estados: pagada, parcial, vencida, pendiente</li>
+            </ul>
+          </div>
+          <div class="glass-card p-8 rounded-2xl hover:shadow-2xl hover:border-primary/40 transition-all duration-300 group">
+            <div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+              <span class="material-symbols-outlined text-3xl">event_repeat</span>
+            </div>
+            <h3 class="font-headline-md text-xl text-primary mb-3">Cuotas de pago</h3>
+            <p class="font-body-md text-body-md text-on-surface-variant mb-4">Gestión de vencimientos vinculados a cada deuda con múltiples monedas y medios de pago.</p>
+            <ul class="space-y-2 text-sm text-on-surface-variant">
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary text-xs mt-0.5">check_circle</span> CLP, UF y USD · Transferencia o Transbank</li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary text-xs mt-0.5">check_circle</span> Filtros: pendientes, vencidas, pagadas</li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary text-xs mt-0.5">check_circle</span> Widget de saldo pendiente y vista detalle</li>
+            </ul>
+          </div>
+          <div class="glass-card p-8 rounded-2xl bg-primary text-white hover:shadow-2xl transition-all duration-300 group">
+            <div class="w-12 h-12 rounded-lg bg-white/20 flex items-center justify-center text-white mb-6 group-hover:scale-110 transition-transform">
+              <span class="material-symbols-outlined text-3xl fill-icon">payments</span>
+            </div>
+            <h3 class="font-headline-md text-xl text-white mb-3">Pagos</h3>
+            <p class="font-body-md text-body-md text-primary-fixed mb-4">Registro y seguimiento de pagos recibidos con asociación a una o varias cuotas.</p>
+            <ul class="space-y-2 text-sm text-primary-fixed">
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-white text-xs mt-0.5">check_circle</span> Estados: Pendiente, Completado, Fallido</li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-white text-xs mt-0.5">check_circle</span> Relación muchos a muchos pago ↔ cuotas</li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-white text-xs mt-0.5">check_circle</span> Vista detalle con cuotas cubiertas</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-section-gap-lg bg-white relative overflow-hidden" id="flujo">
+      <div class="max-w-container-max mx-auto px-gutter">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="font-headline-lg text-headline-lg text-primary mb-4">Flujo de negocio</h2>
+          <p class="font-body-lg text-body-lg text-on-surface-variant">Del registro de la deuda a la actualización del dashboard en cinco pasos claros.</p>
+        </div>
+        <div class="relative">
+          <div class="hidden md:block absolute top-1/2 left-0 right-0 flow-line -translate-y-1/2 mx-16"></div>
+          <div class="grid grid-cols-1 md:grid-cols-5 gap-6 relative z-10">
+            <div class="glass-card p-6 rounded-2xl text-center">
+              <div class="w-14 h-14 rounded-full bg-primary text-white flex items-center justify-center mx-auto mb-4 font-bold text-lg">1</div>
+              <span class="material-symbols-outlined text-primary text-2xl mb-2">business</span>
+              <h4 class="font-bold text-primary text-sm mb-2">Empresa genera deuda</h4>
+              <p class="text-xs text-on-surface-variant">Se registra la obligación con usuario pagador y empresa acreedora.</p>
+            </div>
+            <div class="glass-card p-6 rounded-2xl text-center">
+              <div class="w-14 h-14 rounded-full bg-primary text-white flex items-center justify-center mx-auto mb-4 font-bold text-lg">2</div>
+              <span class="material-symbols-outlined text-primary text-2xl mb-2">receipt</span>
+              <h4 class="font-bold text-primary text-sm mb-2">Deuda por pagar</h4>
+              <p class="text-xs text-on-surface-variant">La deuda queda activa con Pay ID único y descripción.</p>
+            </div>
+            <div class="glass-card p-6 rounded-2xl text-center">
+              <div class="w-14 h-14 rounded-full bg-primary text-white flex items-center justify-center mx-auto mb-4 font-bold text-lg">3</div>
+              <span class="material-symbols-outlined text-primary text-2xl mb-2">event</span>
+              <h4 class="font-bold text-primary text-sm mb-2">Cuotas con vencimiento</h4>
+              <p class="text-xs text-on-surface-variant">Se fracciona en cuotas con montos, fechas y moneda.</p>
+            </div>
+            <div class="glass-card p-6 rounded-2xl text-center">
+              <div class="w-14 h-14 rounded-full bg-teal-glow text-white flex items-center justify-center mx-auto mb-4 font-bold text-lg">4</div>
+              <span class="material-symbols-outlined text-teal-glow text-2xl mb-2">payments</span>
+              <h4 class="font-bold text-primary text-sm mb-2">Pago del usuario</h4>
+              <p class="text-xs text-on-surface-variant">Se registra el pago y se vincula a las cuotas correspondientes.</p>
+            </div>
+            <div class="glass-card p-6 rounded-2xl text-center border-2 border-teal-glow/30">
+              <div class="w-14 h-14 rounded-full bg-teal-glow text-white flex items-center justify-center mx-auto mb-4 font-bold text-lg">5</div>
+              <span class="material-symbols-outlined text-teal-glow text-2xl mb-2">dashboard</span>
+              <h4 class="font-bold text-primary text-sm mb-2">Dashboard actualizado</h4>
+              <p class="text-xs text-on-surface-variant">Recaudación, pendientes y morosidad reflejados al instante.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-section-gap-lg bg-surface-container-low relative" id="publico">
+      <div class="max-w-container-max mx-auto px-gutter">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center">
+          <div>
+            <h2 class="font-headline-lg text-headline-lg text-primary mb-6">Público objetivo</h2>
+            <ul class="space-y-5">
+              <li class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-teal-glow fill-icon shrink-0">storefront</span>
+                <div>
+                  <p class="font-bold text-primary">Empresas con cobranza en cuotas</p>
+                  <p class="text-on-surface-variant text-sm">Organizaciones que cobran a clientes en planes de pago o cuotas periódicas.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-teal-glow fill-icon shrink-0">account_balance_wallet</span>
+                <div>
+                  <p class="font-bold text-primary">Administradores de cartera y cobranzas</p>
+                  <p class="text-on-surface-variant text-sm">Equipos que necesitan visibilidad ejecutiva y control operativo diario.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-teal-glow fill-icon shrink-0">track_changes</span>
+                <div>
+                  <p class="font-bold text-primary">Trazabilidad por usuario y empresa</p>
+                  <p class="text-on-surface-variant text-sm">Organizaciones que requieren auditoría completa de deudas, cuotas y pagos.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-teal-glow fill-icon shrink-0">location_on</span>
+                <div>
+                  <p class="font-bold text-primary">Operación en Chile</p>
+                  <p class="text-on-surface-variant text-sm">Equipos que operan con CLP, UF, USD y medios como Transbank.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="bg-primary rounded-3xl p-10 md:p-12 text-white relative overflow-hidden">
+            <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+            <div class="relative z-10">
+              <span class="material-symbols-outlined text-primary-fixed text-4xl mb-6 fill-icon">format_quote</span>
+              <p class="font-body-lg text-body-lg text-primary-fixed leading-relaxed mb-6">
+                Portal de Pagos es la solución de JJV Solutions para administrar deudas, cuotas y pagos de forma centralizada, con dashboard financiero, filtros de morosidad, múltiples monedas y medios de pago, todo bajo un esquema de permisos integrado al ecosistema modular de la plataforma.
+              </p>
+              <p class="font-label-caps text-label-caps text-white/70 uppercase">Resumen en una frase</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-section-gap-sm bg-primary relative overflow-hidden">
+      <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+      <div class="max-w-container-max mx-auto px-gutter relative z-10">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+          <div>
+            <div class="text-white font-display-hero text-4xl mb-2">3</div>
+            <div class="font-label-caps text-primary-fixed uppercase">Monedas soportadas</div>
+          </div>
+          <div>
+            <div class="text-white font-display-hero text-4xl mb-2">2</div>
+            <div class="font-label-caps text-primary-fixed uppercase">Medios de pago</div>
+          </div>
+          <div>
+            <div class="text-white font-display-hero text-4xl mb-2">4</div>
+            <div class="font-label-caps text-primary-fixed uppercase">Módulos integrados</div>
+          </div>
+          <div>
+            <div class="text-white font-display-hero text-4xl mb-2">RT</div>
+            <div class="font-label-caps text-primary-fixed uppercase">Dashboard en tiempo real</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-section-gap-lg bg-white overflow-hidden" id="contacto">
+      <div class="max-w-container-max mx-auto px-gutter relative z-10">
+        <div class="bg-white rounded-[2rem] shadow-2xl overflow-hidden flex flex-col lg:flex-row">
+          <div class="lg:w-1/2 p-10 md:p-16 bg-primary text-white">
+            <h2 class="font-headline-lg text-headline-lg mb-6">¿Listo para centralizar tus cobranzas?</h2>
+            <p class="opacity-90 mb-12 max-w-md">Solicita una demo de Portal de Pagos y descubre cómo simplificar la gestión de deudas, cuotas y pagos en tu organización.</p>
+            <div class="space-y-8">
+              <div class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-2xl">mail</span>
+                <div>
+                  <p class="font-label-caps text-label-caps opacity-70 mb-1">EMAIL</p>
+                  <a class="text-lg font-bold hover:underline" href="mailto:info.jjvs@gmail.com">info.jjvs@gmail.com</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-2xl">call</span>
+                <div>
+                  <p class="font-label-caps text-label-caps opacity-70 mb-1">TELÉFONO</p>
+                  <a class="text-lg font-bold hover:underline" href="tel:+56988914025">+56 9 8891 4025</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-2xl">schedule</span>
+                <div>
+                  <p class="font-label-caps text-label-caps opacity-70 mb-1">HORARIO</p>
+                  <p class="text-lg font-bold">Lun - Vie: 9:00 AM - 6:00 PM</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="lg:w-1/2 p-10 md:p-16">
+            <form class="space-y-6" id="contact-form">
+              <div>
+                <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" for="nombre">NOMBRE COMPLETO</label>
+                <input class="w-full bg-surface-container px-4 py-3 rounded-lg border-transparent focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all outline-none" id="nombre" name="nombre" placeholder="Juan Pérez" type="text" required>
+              </div>
+              <div>
+                <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" for="email">CORREO CORPORATIVO</label>
+                <input class="w-full bg-surface-container px-4 py-3 rounded-lg border-transparent focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all outline-none" id="email" name="email" placeholder="juan@empresa.com" type="email" required>
+              </div>
+              <div>
+                <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" for="mensaje">MENSAJE</label>
+                <textarea class="w-full bg-surface-container px-4 py-3 rounded-lg border-transparent focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all outline-none" id="mensaje" name="mensaje" placeholder="Cuéntanos sobre tu operación de cobranzas..." rows="4" required></textarea>
+              </div>
+              <button class="w-full bg-primary text-white font-bold py-4 rounded-xl shadow-lg hover:opacity-90 active:scale-95 transition-all" type="submit">Solicitar demo</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-inverse-surface py-section-gap-sm border-t border-outline-variant/20">
+    <div class="max-w-container-max mx-auto px-gutter">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-stack-lg mb-16">
+        <div class="col-span-1 md:col-span-1">
+          <div class="flex items-center gap-2 mb-6">
+            <a href="index.html" aria-label="JJV SOLUTIONS - Inicio">
+              <img alt="JJV SOLUTIONS Logo" class="h-8 brightness-0 invert" src="assets/logo_jjvs.png">
+            </a>
+          </div>
+          <p class="text-surface-variant/70 text-sm leading-relaxed">Centraliza deudas, cuotas y pagos con dashboard financiero y control por roles.</p>
+        </div>
+        <div>
+          <h4 class="text-inverse-primary font-bold mb-6">Producto</h4>
+          <ul class="space-y-4">
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#funcionalidades">Funcionalidades</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#flujo">Flujo de negocio</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-inverse-primary font-bold mb-6">Empresa</h4>
+          <ul class="space-y-4">
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="index.html">Inicio</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="index.html#saas">Soluciones SaaS</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="cotizaciones.html">Cotizaciones</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-inverse-primary font-bold mb-6">Legal</h4>
+          <ul class="space-y-4">
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#">Privacy Policy</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#">Terms of Service</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#">Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-8 border-t border-surface-variant/10 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-surface-variant/50 text-sm">&copy; <span id="year"></span> JJV SOLUTIONS. Todos los derechos reservados.</p>
+        <div class="flex gap-6">
+          <a class="text-surface-variant hover:text-on-primary transition-colors" href="mailto:info.jjvs@gmail.com" aria-label="Email">
+            <span class="material-symbols-outlined">mail</span>
+          </a>
+          <a class="text-surface-variant hover:text-on-primary transition-colors" href="tel:+56988914025" aria-label="Teléfono">
+            <span class="material-symbols-outlined">call</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    window.addEventListener('scroll', function () {
+      var header = document.getElementById('header');
+      if (!header) return;
+      if (window.scrollY > 20) {
+        header.classList.add('shadow-md');
+        header.classList.remove('bg-surface/80');
+        header.classList.add('bg-surface/95');
+      } else {
+        header.classList.remove('shadow-md');
+        header.classList.remove('bg-surface/95');
+        header.classList.add('bg-surface/80');
+      }
+    });
+
+    var contactForm = document.getElementById('contact-form');
+    if (contactForm) {
+      contactForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var nombre = document.getElementById('nombre').value;
+        var email = document.getElementById('email').value;
+        var mensaje = document.getElementById('mensaje').value;
+        var subject = encodeURIComponent('Payment Portal - Consulta de ' + nombre);
+        var body = encodeURIComponent('Nombre: ' + nombre + '\nEmail: ' + email + '\n\n' + mensaje);
+        window.location.href = 'mailto:info.jjvs@gmail.com?subject=' + subject + '&body=' + body;
+      });
+    }
+  </script>
+</body>
+</html>
