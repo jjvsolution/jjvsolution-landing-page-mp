@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="description" content="Contaflow IA: moderniza tu contabilidad con inteligencia artificial. IA que propone, el contador decide. Plan de cuentas Chile, conciliación bancaria y más.">
+  <title>JJV SOLUTIONS | Contaflow IA - Contabilidad con IA</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-primary": "#85d3df",
+            "surface-container-low": "#f1f4f4",
+            "on-primary": "#ffffff",
+            "inverse-on-surface": "#eef1f2",
+            "on-secondary-fixed": "#001b3f",
+            "on-primary-container": "#abf3ff",
+            "outline": "#6f797b",
+            "primary-container": "#18727d",
+            "slate-muted": "#475569",
+            "background": "#f7fafa",
+            "on-surface": "#181c1d",
+            "secondary": "#405e93",
+            "on-tertiary-container": "#ffe1d0",
+            "tertiary-fixed": "#ffdcc6",
+            "outline-variant": "#bec8ca",
+            "error": "#ba1a1a",
+            "tertiary": "#774217",
+            "surface-tint": "#016873",
+            "on-tertiary": "#ffffff",
+            "on-secondary-fixed-variant": "#264679",
+            "primary": "#005862",
+            "on-tertiary-fixed-variant": "#6d390f",
+            "surface-dim": "#d8dadb",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-fixed-dim": "#ffb785",
+            "on-error": "#ffffff",
+            "on-secondary-container": "#315084",
+            "surface": "#f7fafa",
+            "inverse-surface": "#2d3132",
+            "on-secondary": "#ffffff",
+            "on-error-container": "#93000a",
+            "surface-container-high": "#e6e9e9",
+            "tertiary-container": "#94592d",
+            "primary-fixed": "#a1effb",
+            "error-container": "#ffdad6",
+            "slate-text": "#1a1a1a",
+            "surface-variant": "#e0e3e3",
+            "surface-container": "#eceeef",
+            "primary-fixed-dim": "#85d3df",
+            "surface-container-highest": "#e0e3e3",
+            "on-surface-variant": "#3f484a",
+            "on-primary-fixed": "#001f24",
+            "surface-soft": "#f8fafc",
+            "secondary-fixed-dim": "#abc7ff",
+            "on-primary-fixed-variant": "#004f57",
+            "teal-glow": "#24a1ae",
+            "on-background": "#181c1d",
+            "secondary-container": "#a6c4ff",
+            "on-tertiary-fixed": "#301400",
+            "secondary-fixed": "#d7e2ff",
+            "surface-bright": "#f7fafa"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "stack-lg": "32px",
+            "gutter": "24px",
+            "stack-md": "16px",
+            "section-gap-lg": "120px",
+            "section-gap-sm": "64px",
+            "container-max": "1200px"
+          },
+          "fontFamily": {
+            "headline-lg": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "display-hero": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "label-caps": ["Plus Jakarta Sans"],
+            "display-hero-mobile": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+            "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+            "display-hero": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+            "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+            "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+            "display-hero-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "800"}],
+            "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}]
+          }
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .fill-icon {
+      font-variation-settings: 'FILL' 1;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(226, 232, 240, 0.5);
+    }
+    .hero-pattern {
+      background-image: radial-gradient(circle at 2px 2px, rgba(0, 88, 98, 0.03) 1px, transparent 0);
+      background-size: 32px 32px;
+    }
+    .brand-gradient {
+      background: linear-gradient(135deg, #005862 0%, #24a1ae 100%);
+    }
+    .brand-gradient-text {
+      background: linear-gradient(135deg, #005862 0%, #24a1ae 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .skip-link {
+      position: absolute;
+      top: -100%;
+      left: 1rem;
+      z-index: 100;
+      padding: 0.75rem 1rem;
+      background: #005862;
+      color: #ffffff;
+      border-radius: 0.5rem;
+      font-weight: 700;
+    }
+    .skip-link:focus {
+      top: 1rem;
+    }
+  </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface">
+  <a href="#inicio" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm transition-all duration-300 h-20" id="header">
+    <div class="flex justify-between items-center max-w-container-max mx-auto px-gutter h-full">
+      <a href="index.html" class="flex items-center gap-4" aria-label="JJV SOLUTIONS - Inicio">
+        <img alt="JJV SOLUTIONS Logo" class="h-10 w-auto object-contain" src="assets/logo_jjvs.png">
+      </a>
+      <nav class="hidden md:flex items-center gap-stack-lg" aria-label="Navegación principal">
+        <a class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary py-1" href="#inicio">Inicio</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#proceso">Proceso</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#funcionalidades">Funcionalidades</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#planes">Planes</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#contacto">Contacto</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html#saas">Soluciones JJV</a>
+      </nav>
+      <div class="flex items-center gap-4">
+        <a class="brand-gradient text-on-primary font-bold px-6 py-2.5 rounded-lg shadow-md hover:opacity-90 active:scale-95 transition-all" href="#contacto">Prueba gratis</a>
+        <button type="button" class="md:hidden text-primary" id="mobile-menu-btn" aria-label="Abrir menú" aria-expanded="false">
+          <span class="material-symbols-outlined text-headline-md">menu</span>
+        </button>
+      </div>
+    </div>
+    <nav class="md:hidden hidden bg-surface border-b border-outline-variant/30 shadow-lg" id="mobile-nav" aria-label="Navegación móvil">
+      <div class="max-w-container-max mx-auto px-gutter py-4 flex flex-col gap-4">
+        <a class="text-primary font-bold font-body-md py-1" href="#inicio">Inicio</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#proceso">Proceso</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#funcionalidades">Funcionalidades</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#planes">Planes</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#contacto">Contacto</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="index.html#saas">Soluciones JJV</a>
+        <a class="inline-flex brand-gradient text-on-primary font-bold px-6 py-3 rounded-lg text-center" href="#contacto">Prueba gratis</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="relative pt-32 pb-20 overflow-hidden hero-pattern" id="inicio">
+      <div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div class="z-10">
+          <span class="inline-block px-4 py-1.5 mb-6 bg-primary-container/10 text-primary font-label-caps text-label-caps rounded-full uppercase tracking-widest">Contabilidad Chile</span>
+          <h1 class="font-display-hero text-display-hero-mobile md:text-display-hero text-on-surface mb-6">
+            Moderniza tu contabilidad con <span class="brand-gradient-text">inteligencia artificial</span>
+          </h1>
+          <p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-xl">
+            Nuestra tecnología propone, el contador decide. Un flujo de trabajo híbrido que combina la precisión de la IA con el juicio experto del profesional contable chileno.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a class="brand-gradient text-on-primary font-bold px-8 py-4 rounded-xl shadow-xl hover:shadow-primary-container/20 transition-all flex items-center justify-center gap-2" href="#contacto">
+              Prueba gratis
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+            <a class="border-2 border-primary text-primary font-bold px-8 py-4 rounded-xl hover:bg-primary/5 transition-all text-center" href="#funcionalidades">Ver funcionalidades</a>
+          </div>
+          <div class="mt-12 flex items-center gap-6">
+            <div class="flex -space-x-3">
+              <div class="w-10 h-10 rounded-full border-2 border-surface bg-slate-200 overflow-hidden">
+                <img class="w-full h-full object-cover" alt="Contadora profesional chilena" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvuOpyR05jtzMmeDVSuUUvOZZbISQeVELdaGk2ibpfsecyESgJhyuy3waQSbFIet4J7etpVwu96YN7RMBzUOe4-vIyMcyMyRMfjLN8C9Dv95Lqersx2-N0dgGLzix1K6YwxE_k8SoojxUusKgfZhobrlbRWS4YeqSL947kDcjsfrdJq_tXz2kJHs32PdisZSK0D8EwyEQg5xU6IZUQMCGAaDGPTYHLMxQbgRzoMU_zgFZb5P0RPZwqoRESqcycVHNSnVPzGGIldTfP">
+              </div>
+              <div class="w-10 h-10 rounded-full border-2 border-surface bg-slate-200 overflow-hidden">
+                <img class="w-full h-full object-cover" alt="Socio contable senior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDno5VYo4wuvJJfaO8buAPqCTet9al1AuE7b-PRsFsJV4ELS9l2H9vMGVGJ96-uo2ii_V8KKrVVCeq6gZn4Ueefgxv3yUGhByMpBNqT7L5QKa1nrG1OkR601QHPiFbJjn71G3GyxlZMmnmoHJ9PHCL0Ng1PubGqxHGOCyPUT4kLeCwJV2HBcHVoYvmuOxWbVF2sxWq-WMV2tT1gd4-yT7GKQchpPNy0C-6sdJPXqK3tcISUEsdozX2UMFZQlhiehmdRNdzoIu9hqDPh">
+              </div>
+              <div class="w-10 h-10 rounded-full border-2 border-surface bg-slate-200 overflow-hidden">
+                <img class="w-full h-full object-cover" alt="Consultor financiero en Santiago" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1EmDxsV6Xev2kmyzdBjlfLRIN9WN59xB0Sp-wXzulI6tMmoupv7pBYShrjaLV8tk3aSKJYgi0K3BVK8TcHZ3In5znwzOgTnSkzOHqANIBaJbPk4xWA9FX7kibOj2Omi4iRS7K7E9X-l2Umumkkiaj6wyKtsTlbmfue8iW6ITsh2URl1-m4KXfIZOkYYg_AALhwVTWeNsF6F5pR9S6JVcCp65eLbewwgT-BfHfjqYJ9WnSVzxf665mjwPvHaG3Gk4uClEidv82WSlr">
+              </div>
+            </div>
+            <p class="text-on-surface-variant font-label-caps text-label-caps">Estudios contables ya confían en nosotros</p>
+          </div>
+        </div>
+        <div class="relative group">
+          <div class="absolute -inset-4 bg-teal-glow/10 rounded-3xl blur-2xl group-hover:bg-teal-glow/20 transition-all duration-500"></div>
+          <div class="relative glass-card p-6 rounded-3xl shadow-2xl border border-white/40 overflow-hidden">
+            <img class="rounded-xl w-full h-auto shadow-inner border border-outline-variant/30" alt="Dashboard de Contaflow IA con sugerencias de asientos contables" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqc5aHOqt3CYWgJz-Te7qPJu0XKWdxlSDR2nmiTocc2-2ZTRSo2kcfSRZkEZJSObv8ntEAOb3aoRbgqX0yyhtCYhWGYrzSA5Vv6sLIUdjSQ8PLK6Z3iIo6j75FdGVCQqrOJievC14SDB0GQAhkUCcFppDK6mtzPN6qiawocNh9rBKNdNM3LWa2LfuaT8mgVU8yx4-uBSZfriPT2_MdiWtAwh_WrEhp4pKGao1sVmLQ8fBf1AMZWEQHSUeFU70ybf2PW3jyRE1MDClW">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proceso -->
+    <section class="bg-surface-container-low py-section-gap-lg" id="proceso">
+      <div class="max-w-container-max mx-auto px-gutter">
+        <div class="text-center mb-16">
+          <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">¿Cómo funciona Contaflow IA?</h2>
+          <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Nuestro proceso está diseñado para integrarse perfectamente con las herramientas que ya usas diariamente.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+          <div class="hidden md:block absolute top-1/2 left-1/4 right-1/4 h-0.5 border-t-2 border-dashed border-primary/20 -translate-y-8 z-0"></div>
+          <div class="relative z-10 flex flex-col items-center text-center group">
+            <div class="w-20 h-20 bg-surface flex items-center justify-center rounded-2xl shadow-md border border-outline-variant mb-6 group-hover:scale-110 transition-transform duration-300">
+              <span class="material-symbols-outlined text-primary text-4xl">cloud_download</span>
+            </div>
+            <h3 class="font-headline-md text-2xl text-on-surface mb-3">1. Descarga e Importa</h3>
+            <p class="font-body-md text-on-surface-variant">Obtén tus archivos del SII y Bancos manualmente e impórtalos a nuestra plataforma centralizada en segundos.</p>
+          </div>
+          <div class="relative z-10 flex flex-col items-center text-center group">
+            <div class="w-20 h-20 bg-primary flex items-center justify-center rounded-2xl shadow-lg shadow-primary/20 mb-6 group-hover:scale-110 transition-transform duration-300">
+              <span class="material-symbols-outlined text-on-primary text-4xl">psychology</span>
+            </div>
+            <h3 class="font-headline-md text-2xl text-on-surface mb-3">2. Sugerencia de IA</h3>
+            <p class="font-body-md text-on-surface-variant">Contaflow IA procesa cada documento y propone clasificaciones y asientos contables según tu plan de cuentas.</p>
+          </div>
+          <div class="relative z-10 flex flex-col items-center text-center group">
+            <div class="w-20 h-20 bg-surface flex items-center justify-center rounded-2xl shadow-md border border-outline-variant mb-6 group-hover:scale-110 transition-transform duration-300">
+              <span class="material-symbols-outlined text-primary text-4xl">verified</span>
+            </div>
+            <h3 class="font-headline-md text-2xl text-on-surface mb-3">3. Valida y Registra</h3>
+            <p class="font-body-md text-on-surface-variant">Como experto, revisas las propuestas, realizas los ajustes necesarios y validas el registro final permanente.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Funcionalidades -->
+    <section class="py-section-gap-lg" id="funcionalidades">
+      <div class="max-w-container-max mx-auto px-gutter">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+          <div class="max-w-xl">
+            <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Todo lo que necesitas para gestionar Chile 2026</h2>
+            <p class="font-body-lg text-body-lg text-on-surface-variant">Módulos especializados construidos para la normativa tributaria nacional vigente y futura.</p>
+          </div>
+          <a class="text-primary font-bold flex items-center gap-2 hover:gap-3 transition-all group/link" href="#contacto">
+            Solicitar demo <span class="material-symbols-outlined group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
+          </a>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="p-8 rounded-xl bg-white border border-outline-variant/30 hover:border-primary hover:shadow-xl transition-all duration-300 group">
+            <span class="material-symbols-outlined text-primary text-3xl mb-4">corporate_fare</span>
+            <h4 class="font-headline-md text-xl mb-2">Gestión Multiempresa</h4>
+            <p class="text-on-surface-variant">Administra múltiples RUTs desde un único panel con acceso segregado por usuario y roles específicos.</p>
+          </div>
+          <div class="p-8 rounded-xl bg-white border border-outline-variant/30 hover:border-primary hover:shadow-xl transition-all duration-300 group">
+            <span class="material-symbols-outlined text-primary text-3xl mb-4">account_balance</span>
+            <h4 class="font-headline-md text-xl mb-2">Plan de Cuentas Chile 2026</h4>
+            <p class="text-on-surface-variant">Actualizado con las normativas IFRS y requerimientos del SII para el nuevo ciclo tributario.</p>
+          </div>
+          <div class="p-8 rounded-xl bg-white border border-outline-variant/30 hover:border-primary hover:shadow-xl transition-all duration-300 group">
+            <span class="material-symbols-outlined text-primary text-3xl mb-4">currency_exchange</span>
+            <h4 class="font-headline-md text-xl mb-2">Conciliación Bancaria</h4>
+            <p class="text-on-surface-variant">Cruza cartolas bancarias con registros contables automáticamente, detectando discrepancias al instante.</p>
+          </div>
+          <div class="p-8 rounded-xl bg-white border border-outline-variant/30 hover:border-primary hover:shadow-xl transition-all duration-300 group">
+            <span class="material-symbols-outlined text-primary text-3xl mb-4">receipt_long</span>
+            <h4 class="font-headline-md text-xl mb-2">Honorarios y Centralizaciones</h4>
+            <p class="text-on-surface-variant">Automatiza la centralización de boletas de honorarios y facturas recurrentes con un click.</p>
+          </div>
+          <div class="p-8 rounded-xl bg-white border border-outline-variant/30 hover:border-primary hover:shadow-xl transition-all duration-300 group">
+            <span class="material-symbols-outlined text-primary text-3xl mb-4">fact_check</span>
+            <h4 class="font-headline-md text-xl mb-2">Auditoría Completa</h4>
+            <p class="text-on-surface-variant">Historial inmutable de cambios y validaciones para auditorías internas y fiscales sin fricción.</p>
+          </div>
+          <div class="p-8 rounded-xl bg-white border border-outline-variant/30 hover:border-primary hover:shadow-xl transition-all duration-300 group">
+            <span class="material-symbols-outlined text-primary text-3xl mb-4">analytics</span>
+            <h4 class="font-headline-md text-xl mb-2">Reportería Avanzada</h4>
+            <p class="text-on-surface-variant">Balance de 8 columnas, Estados de Resultados y Libros Auxiliares listos para exportar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section class="bg-primary text-on-primary py-section-gap-lg relative overflow-hidden">
+      <div class="max-w-container-max mx-auto px-gutter relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div>
+            <h2 class="font-headline-lg text-headline-lg mb-8">IA con Supervisión Humana: El Estándar de Oro</h2>
+            <div class="flex flex-col gap-8">
+              <div class="flex gap-4">
+                <div class="bg-on-primary/10 p-2 h-fit rounded-lg">
+                  <span class="material-symbols-outlined">timer</span>
+                </div>
+                <div>
+                  <h4 class="font-headline-md text-xl mb-2">Ahorro de Tiempo</h4>
+                  <p class="opacity-80">Reduce hasta un 75% el tiempo dedicado al tipeo y registro manual de documentos.</p>
+                </div>
+              </div>
+              <div class="flex gap-4">
+                <div class="bg-on-primary/10 p-2 h-fit rounded-lg">
+                  <span class="material-symbols-outlined">psychology_alt</span>
+                </div>
+                <div>
+                  <h4 class="font-headline-md text-xl mb-2">Carga Operativa Reducida</h4>
+                  <p class="opacity-80">Elimina el error humano en tareas repetitivas y enfócate en el asesoramiento estratégico.</p>
+                </div>
+              </div>
+              <div class="flex gap-4">
+                <div class="bg-on-primary/10 p-2 h-fit rounded-lg">
+                  <span class="material-symbols-outlined">lock</span>
+                </div>
+                <div>
+                  <h4 class="font-headline-md text-xl mb-2">Privacidad de Datos</h4>
+                  <p class="opacity-80">Encriptación de grado bancario y servidores locales para asegurar que tu información nunca salga del país.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bg-white/5 backdrop-blur-md rounded-2xl p-8 border border-white/10">
+            <div class="flex items-center gap-4 mb-6">
+              <div class="bg-teal-glow w-3 h-3 rounded-full animate-pulse"></div>
+              <p class="font-label-caps text-label-caps uppercase tracking-widest">En Tiempo Real</p>
+            </div>
+            <div class="space-y-6">
+              <div class="bg-white/10 p-4 rounded-xl">
+                <p class="text-sm opacity-60 mb-2 italic">Entrada detectada: Factura Exenta N° 4022</p>
+                <div class="flex items-center justify-between">
+                  <p class="font-semibold">Sugerencia Contaflow IA:</p>
+                  <span class="bg-primary-container text-xs px-2 py-1 rounded">98.4% Precisión</span>
+                </div>
+                <p class="mt-2 text-on-primary/90">Cuenta: 601002 - Gastos de Oficina / IVA: No aplica</p>
+              </div>
+              <div class="flex gap-2 justify-end">
+                <button type="button" class="px-4 py-2 border border-white/30 rounded-lg text-sm hover:bg-white/10 transition-colors">Ajustar</button>
+                <button type="button" class="px-4 py-2 bg-on-primary text-primary rounded-lg text-sm font-bold shadow-lg">Validar Asiento</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planes -->
+    <section class="py-section-gap-lg bg-surface-bright" id="planes">
+      <div class="max-w-container-max mx-auto px-gutter">
+        <div class="text-center mb-16">
+          <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Planes diseñados para crecer</h2>
+          <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Precios transparentes y escalables. Sin costos ocultos de implementación.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-white p-8 rounded-xl border border-outline-variant/30 flex flex-col hover:shadow-lg transition-all">
+            <div class="mb-8">
+              <h3 class="font-headline-md text-xl mb-2">Independiente</h3>
+              <div class="flex items-baseline gap-1">
+                <span class="text-3xl font-bold">$29.990</span>
+                <span class="text-on-surface-variant text-sm">/mes</span>
+              </div>
+              <p class="text-xs text-on-surface-variant mt-2">Para profesionales freelance</p>
+            </div>
+            <ul class="space-y-4 mb-8 flex-grow">
+              <li class="flex gap-2 text-sm items-center"><span class="material-symbols-outlined text-primary text-lg fill-icon">check_circle</span> Hasta 5 empresas</li>
+              <li class="flex gap-2 text-sm items-center"><span class="material-symbols-outlined text-primary text-lg fill-icon">check_circle</span> Plan Cuentas Chile</li>
+              <li class="flex gap-2 text-sm items-center"><span class="material-symbols-outlined text-primary text-lg fill-icon">check_circle</span> IA Sugerencias Básica</li>
+            </ul>
+            <a class="w-full py-3 rounded-lg border-2 border-primary text-primary font-bold hover:bg-primary/5 transition-all text-center" href="#contacto">Elegir Plan</a>
+          </div>
+          <div class="bg-white p-8 rounded-xl border-2 border-primary flex flex-col shadow-xl relative lg:scale-105 z-10">
+            <div class="absolute -top-4 left-1/2 -translate-x-1/2 brand-gradient text-on-primary text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest">Más Popular</div>
+            <div class="mb-8">
+              <h3 class="font-headline-md text-xl mb-2">Profesional</h3>
+              <div class="flex items-baseline gap-1">
+                <span class="text-3xl font-bold">$79.990</span>
+                <span class="text-on-surface-variant text-sm">/mes</span>
+              </div>
+              <p class="text-xs text-on-surface-variant mt-2">Para oficinas en crecimiento</p>
+            </div>
+            <ul class="space-y-4 mb-8 flex-grow">
+              <li class="flex gap-2 text-sm items-center"><span class="material-symbols-outlined text-primary text-lg fill-icon">check_circle</span> Hasta 25 empresas</li>
+              <li class="flex gap-2 text-sm items-center"><span class="material-symbols-outlined text-primary text-lg fill-icon">check_circle</span> IA Sugerencias Avanzada</li>
+              <li class="flex gap-2 text-sm items-center"><span class="material-symbols-outlined text-primary text-lg fill-icon">check_circle</span> Conciliación Bancaria</li>
+              <li class="flex gap-2 text-sm items-center"><span class="material-symbols-outlined text-primary text-lg fill-icon">check_circle</span> Soporte Prioritario</li>
+            </ul>
+            <a class="w-full py-3 rounded-lg brand-gradient text-on-primary font-bold hover:opacity-90 shadow-lg shadow-primary/20 transition-all text-center" href="#contacto">Elegir Plan</a>
+          </div>
+          <div class="bg-white p-8 rounded-xl border border-outline-variant/30 flex flex-col hover:shadow-lg transition-all">
+            <div class="mb-8">
+              <h3 class="font-headline-md text-xl mb-2">Estudio Contable</h3>
+              <div class="flex items-baseline gap-1">
+                <span class="text-3xl font-bold">$199.990</span>
+                <span class="text-on-surface-variant text-sm">/mes</span>
+              </div>
+              <p class="text-xs text-on-surface-variant mt-2">Para firmas consolidadas</p>
+            </div>
+            <ul class="space-y-4 mb-8 flex-grow">
+              <li class="flex gap-2 text-sm items-center"><span class="material-symbols-outlined text-primary text-lg fill-icon">check_circle</span> Hasta 100 empresas</li>
+              <li class="flex gap-2 text-sm items-center"><span class="material-symbols-outlined text-primary text-lg fill-icon">check_circle</span> Usuarios ilimitados</li>
+              <li class="flex gap-2 text-sm items-center"><span class="material-symbols-outlined text-primary text-lg fill-icon">check_circle</span> Reportería Custom</li>
+              <li class="flex gap-2 text-sm items-center"><span class="material-symbols-outlined text-primary text-lg fill-icon">check_circle</span> Account Manager</li>
+            </ul>
+            <a class="w-full py-3 rounded-lg border-2 border-primary text-primary font-bold hover:bg-primary/5 transition-all text-center" href="#contacto">Elegir Plan</a>
+          </div>
+          <div class="bg-white p-8 rounded-xl border border-outline-variant/30 flex flex-col hover:shadow-lg transition-all">
+            <div class="mb-8">
+              <h3 class="font-headline-md text-xl mb-2">Enterprise</h3>
+              <div class="flex items-baseline gap-1">
+                <span class="text-lg">Desde</span>
+                <span class="text-3xl font-bold">$499.990</span>
+                <span class="text-on-surface-variant text-sm">/mes</span>
+              </div>
+              <p class="text-xs text-on-surface-variant mt-2">Personalizado</p>
+            </div>
+            <ul class="space-y-4 mb-8 flex-grow">
+              <li class="flex gap-2 text-sm items-center"><span class="material-symbols-outlined text-primary text-lg fill-icon">check_circle</span> Empresas ilimitadas</li>
+              <li class="flex gap-2 text-sm items-center"><span class="material-symbols-outlined text-primary text-lg fill-icon">check_circle</span> API Access</li>
+              <li class="flex gap-2 text-sm items-center"><span class="material-symbols-outlined text-primary text-lg fill-icon">check_circle</span> Hosting Dedicado</li>
+              <li class="flex gap-2 text-sm items-center"><span class="material-symbols-outlined text-primary text-lg fill-icon">check_circle</span> Soporte 24/7</li>
+            </ul>
+            <a class="w-full py-3 rounded-lg border-2 border-primary text-primary font-bold hover:bg-primary/5 transition-all text-center" href="#contacto">Contactar Ventas</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ y casos de uso -->
+    <section class="py-section-gap-lg">
+      <div class="max-w-container-max mx-auto px-gutter">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+          <div>
+            <h2 class="font-headline-lg text-headline-lg text-on-surface mb-8">Preguntas Frecuentes</h2>
+            <div class="space-y-6">
+              <details class="border-b border-outline-variant pb-4 group" open>
+                <summary class="flex justify-between items-center w-full text-left font-bold text-lg mb-2 cursor-pointer list-none">
+                  ¿Qué tan precisa es la inteligencia artificial?
+                  <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                </summary>
+                <p class="text-on-surface-variant text-sm">Nuestros algoritmos están entrenados específicamente con la lógica tributaria chilena, y a la vez que más se utiliza más se mejora la precisión de las sugerencias, alcanzando una excelente precisión.</p>
+                <!-- <p class="text-on-surface-variant text-sm">Nuestros algoritmos están entrenados específicamente con la lógica tributaria chilena, alcanzando una precisión promedio del 98% en facturación electrónica estándar.</p> -->
+              </details>
+              <details class="border-b border-outline-variant pb-4 group">
+                <summary class="flex justify-between items-center w-full text-left font-bold text-lg mb-2 cursor-pointer list-none">
+                  ¿Mis datos están seguros en la plataforma?
+                  <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                </summary>
+                <p class="text-on-surface-variant text-sm">Utilizamos encriptación AES-256 y cumplimos con la Ley 19.628 de protección de datos personales en Chile, garantizando la confidencialidad absoluta de tu información contable.</p>
+              </details>
+              <details class="border-b border-outline-variant pb-4 group">
+                <summary class="flex justify-between items-center w-full text-left font-bold text-lg mb-2 cursor-pointer list-none">
+                  ¿Puedo importar datos de otros softwares?
+                  <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                </summary>
+                <p class="text-on-surface-variant text-sm">Por el momento no contamos con la posibilidad de importar datos de otros softwares mediante procesos manuales realizados por nuestros equipos. Pero en un futuro cercano, podremos ofrecer esta funcionalidad automatizada.</p>
+                <!-- <p class="text-on-surface-variant text-sm">Sí, contamos con herramientas de mapeo para importar saldos iniciales y cartolas desde cualquier ERP tradicional mediante plantillas Excel optimizadas.</p> -->
+              </details>
+            </div>
+          </div>
+          <div>
+            <h2 class="font-headline-lg text-headline-lg text-on-surface mb-8">Soluciones para cada profesional</h2>
+            <div class="grid grid-cols-1 gap-4">
+              <div class="flex gap-4 p-6 bg-surface-container rounded-xl border border-outline-variant/30">
+                <div class="bg-primary/10 p-3 rounded-full h-fit"><span class="material-symbols-outlined text-primary">person</span></div>
+                <div>
+                  <h4 class="font-bold text-lg">Contadores Independientes</h4>
+                  <p class="text-on-surface-variant text-sm">Escala tu cartera de clientes sin necesidad de contratar asistentes para el ingreso de datos.</p>
+                </div>
+              </div>
+              <div class="flex gap-4 p-6 bg-surface-container rounded-xl border border-outline-variant/30">
+                <div class="bg-primary/10 p-3 rounded-full h-fit"><span class="material-symbols-outlined text-primary">groups</span></div>
+                <div>
+                  <h4 class="font-bold text-lg">Estudios Contables</h4>
+                  <p class="text-on-surface-variant text-sm">Estandariza procesos entre tus analistas y asegura la calidad del registro en toda la organización.</p>
+                </div>
+              </div>
+              <div class="flex gap-4 p-6 bg-surface-container rounded-xl border border-outline-variant/30">
+                <div class="bg-primary/10 p-3 rounded-full h-fit"><span class="material-symbols-outlined text-primary">store</span></div>
+                <div>
+                  <h4 class="font-bold text-lg">Pymes con equipo interno</h4>
+                  <p class="text-on-surface-variant text-sm">Optimiza el departamento de finanzas interno con herramientas que automatizan el cumplimiento.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto (estándar JJV) -->
+    <section class="py-section-gap-lg bg-surface-container-low overflow-hidden relative" id="contacto">
+      <div class="max-w-container-max mx-auto px-gutter relative z-10">
+        <div class="bg-white rounded-[2rem] shadow-2xl overflow-hidden flex flex-col lg:flex-row">
+          <div class="lg:w-1/2 p-10 md:p-16 brand-gradient text-on-primary">
+            <h2 class="font-headline-lg text-headline-lg mb-6">Conversemos sobre tu estudio</h2>
+            <p class="opacity-90 mb-12 max-w-md">Agenda una demostración personalizada con uno de nuestros consultores expertos en tecnología contable.</p>
+            <div class="space-y-8">
+              <div class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-2xl">mail</span>
+                <div>
+                  <p class="font-label-caps text-label-caps opacity-70 mb-1">EMAIL</p>
+                  <a class="text-lg font-bold hover:underline" href="mailto:info.jjvs@gmail.com">info.jjvs@gmail.com</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-2xl">call</span>
+                <div>
+                  <p class="font-label-caps text-label-caps opacity-70 mb-1">TELÉFONO</p>
+                  <a class="text-lg font-bold hover:underline" href="tel:+56988914025">+56 9 8891 4025</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-2xl">schedule</span>
+                <div>
+                  <p class="font-label-caps text-label-caps opacity-70 mb-1">HORARIO</p>
+                  <p class="text-lg font-bold">Lun - Vie: 9:00 AM - 6:00 PM</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="lg:w-1/2 p-10 md:p-16">
+            <form class="space-y-6" id="contact-form">
+              <div>
+                <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" for="nombre">NOMBRE COMPLETO</label>
+                <input class="w-full bg-surface-container px-4 py-3 rounded-lg border-transparent focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all outline-none" id="nombre" name="nombre" placeholder="Juan Pérez" type="text" required>
+              </div>
+              <div>
+                <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" for="empresa">EMPRESA</label>
+                <input class="w-full bg-surface-container px-4 py-3 rounded-lg border-transparent focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all outline-none" id="empresa" name="empresa" placeholder="Consultores Ltda." type="text">
+              </div>
+              <div>
+                <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" for="email">CORREO CORPORATIVO</label>
+                <input class="w-full bg-surface-container px-4 py-3 rounded-lg border-transparent focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all outline-none" id="email" name="email" placeholder="juan@empresa.cl" type="email" required>
+              </div>
+              <div>
+                <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" for="mensaje">MENSAJE</label>
+                <textarea class="w-full bg-surface-container px-4 py-3 rounded-lg border-transparent focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all outline-none" id="mensaje" name="mensaje" placeholder="¿En qué podemos ayudarte?" rows="4" required></textarea>
+              </div>
+              <button class="w-full brand-gradient text-on-primary font-bold py-4 rounded-xl shadow-lg hover:opacity-90 active:scale-95 transition-all" type="submit">Enviar solicitud</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-inverse-surface py-section-gap-sm border-t border-outline-variant/20">
+    <div class="max-w-container-max mx-auto px-gutter">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-stack-lg mb-16">
+        <div class="col-span-1 md:col-span-1">
+          <div class="flex items-center gap-2 mb-6">
+            <a href="index.html" aria-label="JJV SOLUTIONS - Inicio">
+              <img alt="JJV SOLUTIONS Logo" class="h-8 brightness-0 invert" src="assets/logo_jjvs.png">
+            </a>
+          </div>
+          <p class="text-surface-variant/70 text-sm leading-relaxed">
+            Empoderando a los profesionales contables de Chile con tecnología de vanguardia.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-inverse-primary font-bold mb-6">Producto</h4>
+          <ul class="space-y-4">
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#funcionalidades">Funcionalidades</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#proceso">Proceso</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#planes">Planes</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-inverse-primary font-bold mb-6">Empresa</h4>
+          <ul class="space-y-4">
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="index.html">Inicio</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="index.html#saas">Soluciones SaaS</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="encuestas.html">Encuestas</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="cotizaciones.html">Cotizaciones</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-inverse-primary font-bold mb-6">Legal</h4>
+          <ul class="space-y-4">
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#">Privacy Policy</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#">Terms of Service</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#">Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-8 border-t border-surface-variant/10 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-surface-variant/50 text-sm">&copy; <span id="year"></span> JJV SOLUTIONS. Todos los derechos reservados.</p>
+        <div class="flex gap-6">
+          <a class="text-surface-variant hover:text-on-primary transition-colors" href="mailto:info.jjvs@gmail.com" aria-label="Email">
+            <span class="material-symbols-outlined">mail</span>
+          </a>
+          <a class="text-surface-variant hover:text-on-primary transition-colors" href="tel:+56988914025" aria-label="Teléfono">
+            <span class="material-symbols-outlined">call</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    window.addEventListener('scroll', function () {
+      var header = document.getElementById('header');
+      if (!header) return;
+      if (window.scrollY > 20) {
+        header.classList.add('shadow-lg', 'bg-surface/95');
+        header.classList.remove('bg-surface/80');
+      } else {
+        header.classList.remove('shadow-lg', 'bg-surface/95');
+        header.classList.add('bg-surface/80');
+      }
+    });
+
+    var contactForm = document.getElementById('contact-form');
+    if (contactForm) {
+      contactForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var nombre = document.getElementById('nombre').value;
+        var empresa = document.getElementById('empresa').value;
+        var email = document.getElementById('email').value;
+        var mensaje = document.getElementById('mensaje').value;
+        var subject = encodeURIComponent('Contaflow IA - Consulta de ' + nombre);
+        var body = encodeURIComponent('Nombre: ' + nombre + '\nEmpresa: ' + empresa + '\nEmail: ' + email + '\n\n' + mensaje);
+        window.location.href = 'mailto:info.jjvs@gmail.com?subject=' + subject + '&body=' + body;
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="description" content="My Acceso: gestión de identidad y control de acceso empresarial. SSO centralizado, multiempresa, RBAC, MFA y portal de aplicaciones. Solicita una demo.">
+  <title>JJV SOLUTIONS | My Acceso - Gestión de Identidad y Control de Acceso</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-primary": "#85d3df",
+            "surface-container-low": "#f1f4f4",
+            "on-primary": "#ffffff",
+            "inverse-on-surface": "#eef1f2",
+            "on-secondary-fixed": "#001b3f",
+            "on-primary-container": "#abf3ff",
+            "outline": "#6f797b",
+            "primary-container": "#18727d",
+            "slate-muted": "#475569",
+            "background": "#f7fafa",
+            "on-surface": "#181c1d",
+            "secondary": "#405e93",
+            "on-tertiary-container": "#ffe1d0",
+            "tertiary-fixed": "#ffdcc6",
+            "outline-variant": "#bec8ca",
+            "error": "#ba1a1a",
+            "tertiary": "#774217",
+            "surface-tint": "#016873",
+            "on-tertiary": "#ffffff",
+            "on-secondary-fixed-variant": "#264679",
+            "primary": "#005862",
+            "on-tertiary-fixed-variant": "#6d390f",
+            "surface-dim": "#d8dadb",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-fixed-dim": "#ffb785",
+            "on-error": "#ffffff",
+            "on-secondary-container": "#315084",
+            "surface": "#f7fafa",
+            "inverse-surface": "#2d3132",
+            "on-secondary": "#ffffff",
+            "on-error-container": "#93000a",
+            "surface-container-high": "#e6e9e9",
+            "tertiary-container": "#94592d",
+            "primary-fixed": "#a1effb",
+            "error-container": "#ffdad6",
+            "slate-text": "#1a1a1a",
+            "surface-variant": "#e0e3e3",
+            "surface-container": "#eceeef",
+            "primary-fixed-dim": "#85d3df",
+            "surface-container-highest": "#e0e3e3",
+            "on-surface-variant": "#3f484a",
+            "on-primary-fixed": "#001f24",
+            "surface-soft": "#f8fafc",
+            "secondary-fixed-dim": "#abc7ff",
+            "on-primary-fixed-variant": "#004f57",
+            "teal-glow": "#24a1ae",
+            "on-background": "#181c1d",
+            "secondary-container": "#a6c4ff",
+            "on-tertiary-fixed": "#301400",
+            "secondary-fixed": "#d7e2ff",
+            "surface-bright": "#f7fafa"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "stack-lg": "32px",
+            "gutter": "24px",
+            "stack-md": "16px",
+            "section-gap-lg": "120px",
+            "section-gap-sm": "64px",
+            "container-max": "1200px"
+          },
+          "fontFamily": {
+            "headline-lg": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "display-hero": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "label-caps": ["Plus Jakarta Sans"],
+            "display-hero-mobile": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+            "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+            "display-hero": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+            "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+            "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+            "display-hero-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "800"}],
+            "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}]
+          }
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .fill-icon {
+      font-variation-settings: 'FILL' 1;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(226, 232, 240, 0.5);
+    }
+    .hero-pattern {
+      background-image: radial-gradient(circle at 2px 2px, rgba(0, 88, 98, 0.03) 1px, transparent 0);
+      background-size: 32px 32px;
+    }
+    .brand-gradient {
+      background: linear-gradient(135deg, #005862 0%, #24a1ae 100%);
+    }
+    .brand-gradient-text {
+      background: linear-gradient(135deg, #005862 0%, #24a1ae 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .tonal-card {
+      border: 1px solid rgba(190, 200, 202, 0.5);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .tonal-card:hover {
+      border-color: #18727d;
+      box-shadow: 0 20px 40px rgba(0, 42, 92, 0.08);
+      transform: translateY(-4px);
+    }
+    .skip-link {
+      position: absolute;
+      top: -100%;
+      left: 1rem;
+      z-index: 100;
+      padding: 0.75rem 1rem;
+      background: #005862;
+      color: #ffffff;
+      border-radius: 0.5rem;
+      font-weight: 700;
+    }
+    .skip-link:focus {
+      top: 1rem;
+    }
+  </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface">
+  <a href="#inicio" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm transition-all duration-300 h-20" id="header">
+    <div class="flex justify-between items-center max-w-container-max mx-auto px-gutter h-full">
+      <a href="index.html" class="flex items-center gap-4" aria-label="JJV SOLUTIONS - Inicio">
+        <img alt="JJV SOLUTIONS Logo" class="h-10 w-auto object-contain" src="assets/logo_jjvs.png">
+      </a>
+      <nav class="hidden md:flex items-center gap-stack-lg" aria-label="Navegación principal">
+        <a class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary py-1" href="#inicio">Inicio</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#funcionalidades">Funcionalidades</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#beneficios">Beneficios</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#planes">Planes</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#contacto">Contacto</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html#saas">Soluciones JJV</a>
+      </nav>
+      <div class="flex items-center gap-4">
+        <a class="brand-gradient text-on-primary font-bold px-6 py-2.5 rounded-lg shadow-md hover:opacity-90 active:scale-95 transition-all" href="#contacto">Solicitar demo</a>
+        <button type="button" class="md:hidden text-primary" id="mobile-menu-btn" aria-label="Abrir menú" aria-expanded="false">
+          <span class="material-symbols-outlined text-headline-md">menu</span>
+        </button>
+      </div>
+    </div>
+    <nav class="md:hidden hidden bg-surface border-b border-outline-variant/30 shadow-lg" id="mobile-nav" aria-label="Navegación móvil">
+      <div class="max-w-container-max mx-auto px-gutter py-4 flex flex-col gap-4">
+        <a class="text-primary font-bold font-body-md py-1" href="#inicio">Inicio</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#funcionalidades">Funcionalidades</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#beneficios">Beneficios</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#planes">Planes</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#contacto">Contacto</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="index.html#saas">Soluciones JJV</a>
+        <a class="inline-flex brand-gradient text-on-primary font-bold px-6 py-3 rounded-lg text-center" href="#contacto">Solicitar demo</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="relative pt-32 pb-20 overflow-hidden hero-pattern" id="inicio">
+      <div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div class="z-10">
+          <span class="inline-block px-4 py-1.5 mb-6 bg-primary-container/10 text-primary font-label-caps text-label-caps rounded-full uppercase tracking-widest">Gestión de Acceso Inteligente</span>
+          <h1 class="font-display-hero text-display-hero-mobile md:text-display-hero text-on-surface mb-6">
+            Centraliza el acceso a todas tus <span class="brand-gradient-text">aplicaciones</span>
+          </h1>
+          <p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-lg">
+            Simplifica y asegura el Single Sign-On (SSO) y el control de permisos granulares para tu empresa. Protege tus activos digitales con una sola plataforma robusta.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a class="brand-gradient text-on-primary font-bold px-8 py-4 rounded-xl shadow-xl hover:shadow-primary-container/20 transition-all flex items-center justify-center gap-2" href="#contacto">
+              Solicita una demostración
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+            <a class="border-2 border-primary text-primary font-bold px-8 py-4 rounded-xl hover:bg-primary/5 transition-all text-center" href="#planes">Ver planes</a>
+          </div>
+        </div>
+        <div class="relative group">
+          <div class="absolute -inset-4 bg-teal-glow/10 rounded-3xl blur-2xl group-hover:bg-teal-glow/20 transition-all duration-500"></div>
+          <div class="relative glass-card p-6 rounded-3xl shadow-2xl border border-white/40 overflow-hidden">
+            <img class="rounded-xl w-full h-auto shadow-inner border border-outline-variant/30" alt="Dashboard de My Acceso con portal centralizado de aplicaciones corporativas" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGg5iQ4DsrGSlH0WE0hak_5Go9z6wVRcqqvsRxCSaVeeA2ovp4j3a71S41Q0JCnYcvXc1nHhmZw5KrizE_fwbWRzzccnM9KWpA7JIhu_EOKE54q_YfEI18Tsr7lyjrkFjP-U3JdtLi-ad4ZSBC7ysF5QDE9L5ll1Ow-bVZR2e69qjHXXr8XL0vsarboMvx2ym_9un5q3D1xb-14ndalSHFCYPyxVNa_cDWzH7eKCSQgr1RkerRlxDvBX_5dH6mIRrjWY8U_1RDMCDZ">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problema y solución -->
+    <section class="py-section-gap-lg bg-surface-container-low">
+      <div class="max-w-container-max mx-auto px-gutter">
+        <div class="text-center mb-section-gap-sm">
+          <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Problema y solución</h2>
+          <div class="w-20 h-1 brand-gradient mx-auto rounded-full"></div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-gutter items-center">
+          <div class="space-y-stack-lg">
+            <div class="flex gap-4 items-start p-6 rounded-2xl bg-white/50 border-l-4 border-error">
+              <span class="material-symbols-outlined text-error text-3xl">dangerous</span>
+              <div>
+                <h3 class="font-headline-md text-xl text-on-surface mb-2">Fragmentación y riesgo</h3>
+                <p class="text-on-surface-variant">La gestión manual de usuarios en múltiples plataformas genera vulnerabilidades, pérdida de tiempo administrativa y riesgos de seguridad críticos.</p>
+              </div>
+            </div>
+            <div class="flex gap-4 items-start p-6 rounded-2xl bg-white shadow-sm border-l-4 border-teal-glow">
+              <span class="material-symbols-outlined text-teal-glow text-3xl fill-icon">verified_user</span>
+              <div>
+                <h3 class="font-headline-md text-xl text-on-surface mb-2">Solución centralizada Control de Accesos</h3>
+                <p class="text-on-surface-variant">Unificamos todo bajo un solo paraguas de seguridad. Controla quién entra, cuándo y a qué, desde una única consola de mando intuitiva.</p>
+              </div>
+            </div>
+          </div>
+          <div class="relative rounded-2xl overflow-hidden shadow-xl aspect-square lg:aspect-auto min-h-[400px]">
+            <img class="absolute inset-0 w-full h-full object-cover" alt="Comparación visual entre accesos fragmentados y un dashboard centralizado de identidad" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6QUU8WuAXUB_6o3UAlwlQ2-QV89_rUzesnBZEgvs3BEwXRLXXYnpXculm18I6CrCkYvcuterWmIP65FWlP_w8yFO7bIWylWRLj9-4R1jLEUaEi_ZS5KQ2t1S9JMQoTIvGYdAkpVXSWYeVIt_864BTluqwTcR5eDk1jPCvooBmXQROeKjgBb7RSJd8YX7kPZHb7KiIOS7cQIjyuxFgs0NaixQn2IOcvH5qd7mqGlwIlYgY1LyOte3xg_qJbyGmdpg9OA6KlGFEZchv">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Funcionalidades -->
+    <section class="py-section-gap-lg max-w-container-max mx-auto px-gutter" id="funcionalidades">
+      <div class="flex flex-col md:flex-row justify-between items-end gap-stack-md mb-section-gap-sm">
+        <div class="max-w-2xl">
+          <span class="font-label-caps text-label-caps text-primary">Potencia tecnológica</span>
+          <h2 class="font-headline-lg text-headline-lg text-on-surface mt-2">Funcionalidades de clase mundial</h2>
+        </div>
+        <p class="text-on-surface-variant max-w-sm mb-2">Nuestra plataforma evoluciona con tu negocio, ofreciendo herramientas de gestión de identidad precisas.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+        <div class="tonal-card bg-white p-8 rounded-3xl flex flex-col gap-4">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center">
+            <span class="material-symbols-outlined text-primary text-2xl">login</span>
+          </div>
+          <h3 class="font-headline-md text-xl text-on-surface">SSO centralizado</h3>
+          <p class="text-on-surface-variant">Acceso único para todas tus herramientas corporativas sin necesidad de recordar múltiples contraseñas.</p>
+          <div class="mt-auto flex flex-wrap gap-2">
+            <span class="px-3 py-1 bg-surface-container rounded-full text-label-caps font-label-caps text-on-surface-variant text-[10px]">SEGURIDAD</span>
+            <span class="px-3 py-1 bg-surface-container rounded-full text-label-caps font-label-caps text-on-surface-variant text-[10px]">EFICIENCIA</span>
+          </div>
+        </div>
+        <div class="tonal-card bg-white p-8 rounded-3xl flex flex-col gap-4">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center">
+            <span class="material-symbols-outlined text-primary text-2xl">apartment</span>
+          </div>
+          <h3 class="font-headline-md text-xl text-on-surface">Multiempresa</h3>
+          <p class="text-on-surface-variant">Gestiona múltiples unidades de negocio o subsidiarias desde una estructura jerárquica unificada.</p>
+          <div class="mt-auto flex flex-wrap gap-2">
+            <span class="px-3 py-1 bg-surface-container rounded-full text-label-caps font-label-caps text-on-surface-variant text-[10px]">ESCALABLE</span>
+            <span class="px-3 py-1 bg-surface-container rounded-full text-label-caps font-label-caps text-on-surface-variant text-[10px]">HOLDING</span>
+          </div>
+        </div>
+        <div class="tonal-card bg-white p-8 rounded-3xl flex flex-col gap-4">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center">
+            <span class="material-symbols-outlined text-primary text-2xl">manage_accounts</span>
+          </div>
+          <h3 class="font-headline-md text-xl text-on-surface">Control de roles</h3>
+          <p class="text-on-surface-variant">Asigna permisos granulares basados en roles (RBAC) para asegurar que cada usuario vea solo lo necesario.</p>
+          <div class="mt-auto flex flex-wrap gap-2">
+            <span class="px-3 py-1 bg-surface-container rounded-full text-label-caps font-label-caps text-on-surface-variant text-[10px]">POLÍTICAS</span>
+            <span class="px-3 py-1 bg-surface-container rounded-full text-label-caps font-label-caps text-on-surface-variant text-[10px]">CONTROL</span>
+          </div>
+        </div>
+        <div class="tonal-card bg-white p-8 rounded-3xl flex flex-col gap-4">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center">
+            <span class="material-symbols-outlined text-primary text-2xl">key</span>
+          </div>
+          <h3 class="font-headline-md text-xl text-on-surface">Gestión de tokens</h3>
+          <p class="text-on-surface-variant">Ciclo de vida completo para tokens de API y autenticación de servicios, con rotación automática.</p>
+          <div class="mt-auto flex flex-wrap gap-2">
+            <span class="px-3 py-1 bg-surface-container rounded-full text-label-caps font-label-caps text-on-surface-variant text-[10px]">DEVELOPER</span>
+            <span class="px-3 py-1 bg-surface-container rounded-full text-label-caps font-label-caps text-on-surface-variant text-[10px]">API</span>
+          </div>
+        </div>
+        <div class="tonal-card bg-white p-8 rounded-3xl flex flex-col gap-4">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center">
+            <span class="material-symbols-outlined text-primary text-2xl">grid_view</span>
+          </div>
+          <h3 class="font-headline-md text-xl text-on-surface">Portal de apps</h3>
+          <p class="text-on-surface-variant">Lanzador personalizable para empleados con acceso directo a sus herramientas habilitadas.</p>
+          <div class="mt-auto flex flex-wrap gap-2">
+            <span class="px-3 py-1 bg-surface-container rounded-full text-label-caps font-label-caps text-on-surface-variant text-[10px]">UX</span>
+            <span class="px-3 py-1 bg-surface-container rounded-full text-label-caps font-label-caps text-on-surface-variant text-[10px]">PRODUCTIVIDAD</span>
+          </div>
+        </div>
+        <div class="tonal-card bg-primary p-8 rounded-3xl flex flex-col gap-4 text-on-primary">
+          <div class="w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center">
+            <span class="material-symbols-outlined text-white text-2xl">add_moderator</span>
+          </div>
+          <h3 class="font-headline-md text-xl">Seguridad avanzada</h3>
+          <p class="text-primary-fixed">Autenticación multifactor (MFA), logs de auditoría y reportes de cumplimiento normativo automáticos.</p>
+          <a class="mt-auto text-sm font-bold flex items-center gap-2 hover:translate-x-1 transition-transform" href="#contacto">
+            Ver más detalles <span class="material-symbols-outlined text-sm">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section class="py-section-gap-lg bg-surface-container-highest overflow-hidden" id="beneficios">
+      <div class="max-w-container-max mx-auto px-gutter">
+        <div class="grid lg:grid-cols-2 gap-stack-lg items-center">
+          <div class="order-2 lg:order-1">
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-white p-8 rounded-2xl shadow-sm space-y-4">
+                <span class="text-4xl font-bold text-primary">99.9%</span>
+                <p class="font-label-caps text-label-caps text-on-surface-variant">PLATAFORMA SIEMPRE EN LÍNEA</p>
+              </div>
+              <div class="bg-white p-8 rounded-2xl shadow-sm space-y-4 translate-y-8">
+                <span class="text-4xl font-bold text-primary">-40%</span>
+                <p class="font-label-caps text-label-caps text-on-surface-variant">TIEMPO EN GESTIÓN DE ACCESOS ADMIN</p>
+              </div>
+              <div class="bg-white p-8 rounded-2xl shadow-sm space-y-4">
+                <span class="text-4xl font-bold text-primary">24/7</span>
+                <p class="font-label-caps text-label-caps text-on-surface-variant">SOPORTE CUANDO LO NECESITES</p>
+              </div>
+              <div class="bg-white p-8 rounded-2xl shadow-sm space-y-4 translate-y-8">
+                <span class="text-4xl font-bold text-primary">Zero</span>
+                <p class="font-label-caps text-label-caps text-on-surface-variant">PARA TODAS TUS APLICACIONES</p>
+              </div>
+            </div>
+          </div>
+          <div class="order-1 lg:order-2 space-y-stack-md">
+            <span class="font-label-caps text-label-caps text-primary">Beneficios</span>
+            <h2 class="font-headline-lg text-headline-lg text-on-surface">Diseñado para la eficiencia operativa</h2>
+            <ul class="space-y-4">
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-teal-glow fill-icon">check_circle</span>
+                <span class="text-lg">Seguridad robusta sin fricción para el usuario.</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-teal-glow fill-icon">check_circle</span>
+                <span class="text-lg">Menor esfuerzo administrativo en IT.</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-teal-glow fill-icon">check_circle</span>
+                <span class="text-lg">Escalabilidad inmediata para nuevas apps.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planes -->
+    <section class="py-section-gap-lg max-w-container-max mx-auto px-gutter" id="planes">
+      <div class="text-center mb-16">
+        <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Planes que crecen contigo</h2>
+        <p class="text-on-surface-variant">Escoge el nivel de control que tu organización necesita.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white p-8 rounded-3xl border border-outline-variant/30 flex flex-col h-full hover:shadow-xl transition-all">
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Básico</h3>
+          <div class="my-6">
+            <span class="text-4xl font-bold text-on-surface">$19.990</span>
+            <span class="text-on-surface-variant">/mes</span>
+          </div>
+          <p class="text-on-surface-variant mb-8 text-sm">Ideal para startups y equipos pequeños que inician su centralización.</p>
+          <ul class="space-y-4 mb-10 flex-grow">
+            <li class="flex items-center gap-3 text-on-surface-variant">
+              <span class="material-symbols-outlined text-teal-glow fill-icon">check_circle</span>
+              Hasta 50 usuarios
+            </li>
+            <li class="flex items-center gap-3 text-on-surface-variant">
+              <span class="material-symbols-outlined text-teal-glow fill-icon">check_circle</span>
+              SSO básico (10 apps)
+            </li>
+            <li class="flex items-center gap-3 text-on-surface-variant">
+              <span class="material-symbols-outlined text-teal-glow fill-icon">check_circle</span>
+              Roles estándar
+            </li>
+            <li class="flex items-center gap-3 text-on-surface-variant">
+              <span class="material-symbols-outlined text-teal-glow fill-icon">check_circle</span>
+              Soporte por email
+            </li>
+          </ul>
+          <a class="w-full py-3 border-2 border-primary text-primary font-bold rounded-xl hover:bg-primary/5 transition-all text-center" href="#contacto">Comenzar ahora</a>
+        </div>
+        <div class="bg-white p-8 rounded-3xl border-2 border-primary flex flex-col h-full shadow-2xl relative transform md:-translate-y-4">
+          <div class="absolute top-0 right-8 transform -translate-y-1/2 bg-teal-glow text-on-primary px-4 py-1 rounded-full text-label-caps font-label-caps">RECOMENDADO</div>
+          <h3 class="font-headline-md text-headline-md text-primary mb-2">Pro</h3>
+          <div class="my-6">
+            <span class="text-4xl font-bold text-on-surface">$49.990</span>
+            <span class="text-on-surface-variant">/mes</span>
+          </div>
+          <p class="text-on-surface-variant mb-8 text-sm">Control total para empresas en crecimiento con necesidades de seguridad.</p>
+          <ul class="space-y-4 mb-10 flex-grow">
+            <li class="flex items-center gap-3 text-on-surface">
+              <span class="material-symbols-outlined text-primary fill-icon">check_circle</span>
+              Usuarios ilimitados
+            </li>
+            <li class="flex items-center gap-3 text-on-surface">
+              <span class="material-symbols-outlined text-primary fill-icon">check_circle</span>
+              SSO ilimitado
+            </li>
+            <li class="flex items-center gap-3 text-on-surface">
+              <span class="material-symbols-outlined text-primary fill-icon">check_circle</span>
+              Multiempresa (hasta 3)
+            </li>
+            <li class="flex items-center gap-3 text-on-surface">
+              <span class="material-symbols-outlined text-primary fill-icon">check_circle</span>
+              Autenticación MFA
+            </li>
+            <li class="flex items-center gap-3 text-on-surface">
+              <span class="material-symbols-outlined text-primary fill-icon">check_circle</span>
+              Soporte prioritario
+            </li>
+          </ul>
+          <a class="w-full py-4 brand-gradient text-on-primary font-bold rounded-xl shadow-lg hover:opacity-90 transition-all text-center" href="#contacto">Seleccionar Pro</a>
+        </div>
+        <div class="bg-white p-8 rounded-3xl border border-outline-variant/30 flex flex-col h-full hover:shadow-xl transition-all">
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Enterprise</h3>
+          <div class="my-6">
+            <span class="text-4xl font-bold text-on-surface">$99.990</span>
+            <span class="text-on-surface-variant">/mes</span>
+          </div>
+          <p class="text-on-surface-variant mb-8 text-sm">Soluciones personalizadas y cumplimiento para grandes corporaciones.</p>
+          <ul class="space-y-4 mb-10 flex-grow">
+            <li class="flex items-center gap-3 text-on-surface-variant">
+              <span class="material-symbols-outlined text-teal-glow fill-icon">check_circle</span>
+              Multiempresa ilimitado
+            </li>
+            <li class="flex items-center gap-3 text-on-surface-variant">
+              <span class="material-symbols-outlined text-teal-glow fill-icon">check_circle</span>
+              Auditoría en tiempo real
+            </li>
+            <li class="flex items-center gap-3 text-on-surface-variant">
+              <span class="material-symbols-outlined text-teal-glow fill-icon">check_circle</span>
+              Integración on-premise
+            </li>
+            <li class="flex items-center gap-3 text-on-surface-variant">
+              <span class="material-symbols-outlined text-teal-glow fill-icon">check_circle</span>
+              Customer Success Manager
+            </li>
+          </ul>
+          <a class="w-full py-3 border-2 border-primary text-primary font-bold rounded-xl hover:bg-primary/5 transition-all text-center" href="#contacto">Contactar ventas</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto (estándar JJV) -->
+    <section class="py-section-gap-lg bg-surface-container-low overflow-hidden relative" id="contacto">
+      <div class="max-w-container-max mx-auto px-gutter relative z-10">
+        <div class="bg-white rounded-[2rem] shadow-2xl overflow-hidden flex flex-col lg:flex-row">
+          <div class="lg:w-1/2 p-10 md:p-16 brand-gradient text-on-primary">
+            <h2 class="font-headline-lg text-headline-lg mb-6">Hablemos de tu seguridad</h2>
+            <p class="opacity-90 mb-12 max-w-md">Déjanos tus datos y un especialista se pondrá en contacto contigo para una consultoría personalizada sobre Control de Accesos.</p>
+            <div class="space-y-8">
+              <div class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-2xl">mail</span>
+                <div>
+                  <p class="font-label-caps text-label-caps opacity-70 mb-1">EMAIL</p>
+                  <a class="text-lg font-bold hover:underline" href="mailto:info.jjvs@gmail.com">info.jjvs@gmail.com</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-2xl">call</span>
+                <div>
+                  <p class="font-label-caps text-label-caps opacity-70 mb-1">TELÉFONO</p>
+                  <a class="text-lg font-bold hover:underline" href="tel:+56988914025">+56 9 8891 4025</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-2xl">schedule</span>
+                <div>
+                  <p class="font-label-caps text-label-caps opacity-70 mb-1">HORARIO</p>
+                  <p class="text-lg font-bold">Lun - Vie: 9:00 AM - 6:00 PM</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="lg:w-1/2 p-10 md:p-16">
+            <form class="space-y-6" id="contact-form">
+              <div>
+                <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" for="nombre">NOMBRE COMPLETO</label>
+                <input class="w-full bg-surface-container px-4 py-3 rounded-lg border-transparent focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all outline-none" id="nombre" name="nombre" placeholder="Juan Pérez" type="text" required>
+              </div>
+              <div>
+                <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" for="empresa">EMPRESA</label>
+                <input class="w-full bg-surface-container px-4 py-3 rounded-lg border-transparent focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all outline-none" id="empresa" name="empresa" placeholder="Mi Empresa SpA" type="text">
+              </div>
+              <div>
+                <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" for="email">CORREO CORPORATIVO</label>
+                <input class="w-full bg-surface-container px-4 py-3 rounded-lg border-transparent focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all outline-none" id="email" name="email" placeholder="juan@empresa.cl" type="email" required>
+              </div>
+              <div>
+                <label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" for="mensaje">MENSAJE</label>
+                <textarea class="w-full bg-surface-container px-4 py-3 rounded-lg border-transparent focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all outline-none" id="mensaje" name="mensaje" placeholder="Cuéntanos sobre tus necesidades de acceso..." rows="4" required></textarea>
+              </div>
+              <button class="w-full brand-gradient text-on-primary font-bold py-4 rounded-xl shadow-lg hover:opacity-90 active:scale-95 transition-all" type="submit">Enviar solicitud</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-inverse-surface py-section-gap-sm border-t border-outline-variant/20">
+    <div class="max-w-container-max mx-auto px-gutter">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-stack-lg mb-16">
+        <div class="col-span-1 md:col-span-1">
+          <div class="flex items-center gap-2 mb-6">
+            <a href="index.html" aria-label="JJV SOLUTIONS - Inicio">
+              <img alt="JJV SOLUTIONS Logo" class="h-8 brightness-0 invert" src="assets/logo_jjvs.png">
+            </a>
+          </div>
+          <p class="text-surface-variant/70 text-sm leading-relaxed">
+            Líderes en infraestructura de identidad moderna y soluciones de seguridad empresarial.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-inverse-primary font-bold mb-6">Producto</h4>
+          <ul class="space-y-4">
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#funcionalidades">Funcionalidades</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#beneficios">Beneficios</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#planes">Planes</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-inverse-primary font-bold mb-6">Empresa</h4>
+          <ul class="space-y-4">
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="index.html">Inicio</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="index.html#saas">Soluciones SaaS</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="encuestas.html">Encuestas</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="cotizaciones.html">Cotizaciones</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-inverse-primary font-bold mb-6">Legal</h4>
+          <ul class="space-y-4">
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#">Privacy Policy</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#">Terms of Service</a></li>
+            <li><a class="text-surface-variant hover:text-teal-glow transition-colors" href="#">Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-8 border-t border-surface-variant/10 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-surface-variant/50 text-sm">&copy; <span id="year"></span> JJV SOLUTIONS. Todos los derechos reservados.</p>
+        <div class="flex gap-6">
+          <a class="text-surface-variant hover:text-on-primary transition-colors" href="mailto:info.jjvs@gmail.com" aria-label="Email">
+            <span class="material-symbols-outlined">mail</span>
+          </a>
+          <a class="text-surface-variant hover:text-on-primary transition-colors" href="tel:+56988914025" aria-label="Teléfono">
+            <span class="material-symbols-outlined">call</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    window.addEventListener('scroll', function () {
+      var header = document.getElementById('header');
+      if (!header) return;
+      if (window.scrollY > 20) {
+        header.classList.add('shadow-lg', 'bg-surface/95');
+        header.classList.remove('bg-surface/80');
+      } else {
+        header.classList.remove('shadow-lg', 'bg-surface/95');
+        header.classList.add('bg-surface/80');
+      }
+    });
+
+    var contactForm = document.getElementById('contact-form');
+    if (contactForm) {
+      contactForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var nombre = document.getElementById('nombre').value;
+        var empresa = document.getElementById('empresa').value;
+        var email = document.getElementById('email').value;
+        var mensaje = document.getElementById('mensaje').value;
+        var subject = encodeURIComponent('My Acceso - Consulta de ' + nombre);
+        var body = encodeURIComponent('Nombre: ' + nombre + '\nEmpresa: ' + empresa + '\nEmail: ' + email + '\n\n' + mensaje);
+        window.location.href = 'mailto:info.jjvs@gmail.com?subject=' + subject + '&body=' + body;
+      });
+    }
+  </script>
+</body>
+</html>
