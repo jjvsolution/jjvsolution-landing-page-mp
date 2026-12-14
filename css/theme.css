@@ -160,9 +160,9 @@ html.dark body { background-color: var(--color-bg); }
 html.dark img[src*="logo"] { filter: brightness(0) invert(1) opacity(.92); }
 
 /* Logo del footer: blanco sobre footer oscuro (tema claro), oscuro sobre footer claro (tema oscuro) */
-.footer-logo--on-light { display: none; }
-html.dark .footer-logo--on-dark { display: none; }
-html.dark img.footer-logo--on-light { display: block; filter: none; }
+img.footer-logo--on-light { display: none !important; }
+html.dark img.footer-logo--on-dark { display: none !important; }
+html.dark img.footer-logo--on-light { display: block !important; filter: none !important; }
 
 /* Transición suave al cambiar de tema (no se aplica en la carga inicial) */
 html.theme-anim,
